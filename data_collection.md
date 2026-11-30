@@ -35,12 +35,12 @@ Array.from(
 <script src=" https://cdn.jsdelivr.net/npm/chart.js@4.5.0/dist/chart.umd.min.js "></script>
 <script src="./assets/progress.js"></script>
 
-<figure>
-    <a href="./assets/map-promised-gathered.png" target="_blank">
-        <img src="./assets/map-promised-gathered.png" alt="World map showing locations of collected plankton imaging datasets, anticipated contributions, and contributing institutions."/>
-    </a>
-  <figcaption>Geographic distribution of plankton imaging datasets already collected by the AqQua project (colored dots, by instrument type) and anticipated contributions (light gray crosses) pledged by collaborators. Yellow stars mark contributing institutions.</figcaption>
-</figure>
+<!-- <figure> -->
+<!--     <a href="./assets/map-promised-gathered.png" target="_blank"> -->
+<!--         <img src="./assets/map-promised-gathered.png" alt="World map showing locations of collected plankton imaging datasets, anticipated contributions, and contributing institutions."/> -->
+<!--     </a> -->
+<!--   <figcaption>Geographic distribution of plankton imaging datasets already collected by the AqQua project (colored dots, by instrument type) and anticipated contributions (light gray crosses) pledged by collaborators. Yellow stars mark contributing institutions.</figcaption> -->
+<!-- </figure> -->
 
 The goal of the AqQua project is to:
 
